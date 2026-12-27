@@ -1,12 +1,12 @@
 # XM6 Bar for Homebrew
 
-Install [XM6 Bar](https://github.com/umrndem/XM6Bar) on a Mac running macOS 13 or later. This is a third-party tap maintained alongside the app.
+Install [XM6 Bar](https://github.com/umrndem/XM6Bar) on a Mac running macOS 13 or later. This is a third-party tap maintained alongside the app. You need Apple’s Command Line Tools or Xcode. If needed, run `xcode-select --install` first and wait for it to finish.
 
 ```sh
 brew install --cask umrndem/tap/xm6bar
 ```
 
-Run the command as the signed-in user. It uses the same per-user installer as the [GitHub release](https://github.com/umrndem/XM6Bar/releases/latest). The cask checks the ZIP against its pinned SHA-256 digest. The installer fetches and verifies six product photos from Sony, builds the icon and starts XM6 Bar at login. The app is ad hoc signed and has no Apple notarization. macOS may ask for approval.
+Run this from your signed-in macOS session without sudo. Homebrew verifies a pinned source archive, then builds XM6 Bar locally. The first build may take a few minutes. The installer downloads six product photos from Sony, checks their hashes and sets up a login service. It uses ad hoc signing. The app has no Apple notarization.
 
 If a previous copy was installed directly, this replaces it in `~/Applications`. Homebrew will then manage that installation. Pair your WH-1000XM6 in Bluetooth settings and allow access when prompted.
 

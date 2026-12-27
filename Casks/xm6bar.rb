@@ -1,23 +1,25 @@
 cask "xm6bar" do
   version "2.3"
-  sha256 "a2fea9293510da6e8e797c3370f6695e4622b0e9fd4b646fac941da37dc9a8e1"
+  sha256 "b542211b802898f23c211e55e1c28c7a0f13c32372329c563b7f1b2c75f04757"
 
-  url "https://github.com/umrndem/XM6Bar/releases/download/v#{version}/XM6Bar.zip"
+  source = "fed182ed479b65329d44d3809123cb7d84de0f9c"
+  url "https://github.com/umrndem/XM6Bar/archive/#{source}.tar.gz"
   name "XM6 Bar"
   desc "Menu bar controls and wear detection for Sony WH-1000XM6 headphones"
   homepage "https://github.com/umrndem/XM6Bar"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
-  # The release installer verifies the photos, assembles the app and registers
-  # its login service for the current user. Both scripts run without sudo.
+  # Build locally with Apple's Command Line Tools. The release binaries
+  # are ad hoc signed. The installer registers a per-user login service.
   installer script: {
-    executable: "XM6Bar/install.sh",
+    executable: "/usr/bin/make",
+    args:       ["-C", "#{staged_path}/XM6Bar-#{source}", "install-user"],
     sudo:       false,
   }
 
   uninstall script: {
-    executable: "XM6Bar/uninstall.sh",
+    executable: "XM6Bar-#{source}/uninstall.sh",
     sudo:       false,
   }
 
