@@ -1,8 +1,8 @@
 cask "xm6bar" do
-  version "2.3"
-  sha256 "b542211b802898f23c211e55e1c28c7a0f13c32372329c563b7f1b2c75f04757"
+  version "2.4"
+  sha256 "2aebe0119c9f048eea7c8edf7d2bf5d08886b37a6c18032d936ae5e8edee7d9c"
 
-  source = "fed182ed479b65329d44d3809123cb7d84de0f9c"
+  source = "d0e41f9969123fda731fcbf0474672e184491187"
   url "https://github.com/umrndem/XM6Bar/archive/#{source}.tar.gz"
   name "XM6 Bar"
   desc "Menu bar controls and wear detection for Sony WH-1000XM6 headphones"
