@@ -1,8 +1,8 @@
 cask "xm6bar" do
-  version "2.5.1"
-  sha256 "c750b4c5995851bc6166b14872bcd41a0408bb612a025b38a86e350591cb4fb7"
+  version "2.6"
+  sha256 "ca80b2b0cfd929bd0371de9bcc9b8d7dd98614bc3cf1fd203fb53d04aa29e7f4"
 
-  source = "8e6db79b61c618d4fcca2472719d86f679fbb88a"
+  source = "256e6da3ba602e7c2323726dd9b6192de0229449"
   url "https://github.com/umrndem/XM6Bar/archive/#{source}.tar.gz"
   name "XM6 Bar"
   desc "Menu bar controls and wear detection for Sony WH-1000XM6 headphones"
@@ -26,7 +26,8 @@ cask "xm6bar" do
   caveats <<~EOS
     XM6 Bar lives in ~/Applications and starts at login. Connect your
     WH-1000XM6 and allow Bluetooth access if prompted. The menu bar item
-    is hidden while the headphones are disconnected.
+    is hidden while the headphones are disconnected. Renamed pairs are
+    detected by Bluetooth product ID. Reopen the app for connection help.
     The Terminal viewer is at ~/.local/bin/xm6.
   EOS
 end

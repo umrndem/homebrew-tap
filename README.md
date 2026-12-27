@@ -6,9 +6,9 @@ Install [XM6 Bar](https://github.com/umrndem/XM6Bar) on a Mac running macOS 13 o
 brew install --cask umrndem/tap/xm6bar
 ```
 
-Run this from your signed-in macOS session without sudo. Homebrew verifies a pinned source archive, then builds XM6 Bar locally. The first build may take a few minutes. The installer downloads six product photos from Sony, checks their hashes and sets up a login service. It uses ad hoc signing. The app has no Apple notarization.
+Run this from your signed-in macOS session without sudo. Homebrew verifies a pinned source archive, then builds XM6 Bar locally. The first build may take a few minutes. The installer sets up a login service and retrieves verified Sony photos when available. Missing photos never block installation. It uses ad hoc signing. The app has no Apple notarization.
 
-If a previous copy was installed directly, this replaces it in `~/Applications`. Homebrew will then manage that installation. Pair your WH-1000XM6 in Bluetooth settings and allow access when prompted.
+If a previous copy was installed directly, this replaces it in `~/Applications`. Homebrew will then manage that installation. Pair your WH-1000XM6 in Bluetooth settings and allow access when prompted. Renamed headphones are detected using their Bluetooth product ID. Reopen XM6 Bar for connection help.
 
 ## Update
 
